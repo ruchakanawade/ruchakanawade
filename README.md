@@ -1,34 +1,46 @@
-# Hi, I’m Rucha Kanawade 👋
+# Hi, I'm Rucha Kanawade 👋
+
+### Java Full Stack Developer | PG-DAC (CDAC) Student
 
 ---
 
-## 👩‍💻 About me
-I’m **Rucha Kanawade** — an aspiring software and data enthusiast who loves building clean, useful projects that solve real problems. I enjoy learning full‑stack development, data analysis, and practical machine‑learning applications that intersect with engineering workflows.
+## 👩‍💻 About Me
 
-## 🌱 I’m learning
-- Python 
-- AIML
-- Advance SQL
-- Java Full Stack Development
-- React and modern frontend development
-- Data Analysis & Visualization
+I'm Rucha Kanawade, an aspiring Java Full Stack Developer passionate about building software applications and learning new technologies.
 
-## 🛠️ Tech stack
-- **Languages:** Python, java,JavaScript, C++.
-- **Web:** HTML, CSS, 
-- **Data / ML:** Pandas, NumPy, scikit-learn, PyTorch, TensorFlow
-- **Tools:** ORACLE, Git, vscode, GitHub, SQL, Jupyter Notebook
+- 🎓 Currently pursuing **Post Graduate Diploma in Advanced Computing (PG-DAC) at CDAC**.
+- 💻 Interested in Java Development, Backend Development, and Full Stack Technologies.
+- 🌱 Continuously improving my programming, problem-solving, and software development skills.
+- 🚀 Enjoy building practical projects and exploring new technologies.
 
-## 💼 Featured projects
--**AI mock interview app**:https://github.com/ruchakanawade/AI-Powered-Mock-Interview-Platform-with-Nextjs
+## 🛠️ Technical Skills
 
+- **Programming Languages:** Java, Python, C++, JavaScript
+- **Java Technologies:** Core Java, OOPs, JDBC, Servlets, JSP
+- **Frameworks:** Spring, Spring Boot
+- **Web Technologies:** HTML, CSS, JavaScript
+- **Databases:** SQL, MySQL, Oracle
+- **Tools:** Git, GitHub, VS Code, Eclipse, Spring Tool Suite
 
--**AI-Powered Cotton Ball Classification System for Cotton Balls**:https://github.com/ruchakanawade/AI-Powered-Cotton-Ball-Classification-System-for-Cotton-Balls
+## 📚 Currently Learning
 
+- Advanced Java Programming
+- Spring Boot and REST APIs
+- Data Structures and Algorithms
+- Full Stack Application Development
 
-## 📫 Contact
-- LinkedIn: [linkedin.com/in/rucha-kanawade-49bb38264](https://www.linkedin.com/in/rucha-kanawade-49bb38264)
-- Email: rucha.kanawade@mitaoe.ac.in
+## 💼 Featured Projects
+
+- **[AI Mock Interview Platform](https://github.com/ruchakanawade/AI-Powered-Mock-Interview-Platform-with-Nextjs)** – An AI-powered platform that generates mock interviews and provides personalized feedback.
+
+- **[AI-Powered Cotton Ball Classification](https://github.com/ruchakanawade/AI-Powered-Cotton-Ball-Classification-System-for-Cotton-Balls)** – An image classification project using CNN and deep learning to classify cotton balls.
+
+## 📫 Connect With Me
+
+- **LinkedIn:** [Rucha Kanawade](https://www.linkedin.com/in/rucha-kanawade-49bb38264/)
+- **Email:** rucha.kanawade@mitaoe.ac.in
+- **GitHub:** [ruchakanawade](https://github.com/ruchakanawade)
 
 ---
-✨ Always curious, always building!
+
+⭐ Always learning, coding, and building!
